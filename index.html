@@ -1,12 +1,136 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My GitHub Pages Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Actions Lab - Wahaj Ahmad Khan</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #1f2937;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+            background: white;
+            padding: 40px 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .tag {
+            background: #eaf2ff;
+            color: #1d4ed8;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        h1 {
+            margin-top: 30px;
+            color: #111827;
+            font-size: 36px;
+        }
+
+        .subtitle {
+            color: #4b5563;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .student-details {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 25px auto;
+            max-width: 400px;
+        }
+
+        .detail {
+            font-size: 17px;
+            margin: 12px 0;
+        }
+
+        .label {
+            color: #64748b;
+        }
+
+        .value {
+            color: #111827;
+            font-weight: bold;
+        }
+
+        .message {
+            background: #ecfdf5;
+            color: #166534;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        footer {
+            margin-top: 25px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hello, GitHub Actions! My website is updated.</h1>
-    <p>This website is deployed automatically using GitHub Actions.</p>
-    <h2>My First CI/CD Experiment</h2>
-    <p>Successfully deployed using my own GitHub repository.</p>
+
+    <div class="container">
+
+        <span class="tag">
+            GITHUB ACTIONS &amp; GITHUB PAGES
+        </span>
+
+        <h1>Hello, GitHub Actions!</h1>
+
+        <p class="subtitle">
+            This website demonstrates automated deployment
+            using GitHub Actions and GitHub Pages.
+        </p>
+
+        <div class="student-details">
+
+            <p class="detail">
+                <span class="label">Name:</span>
+                <strong class="value">Wahaj Ahmad Khan</strong>
+            </p>
+
+            <p class="detail">
+                <span class="label">USN:</span>
+                <strong class="value">1DS24CB059</strong>
+            </p>
+
+        </div>
+
+        <div class="message">
+            Successfully deployed using my own GitHub repository.
+        </div>
+
+        <footer>
+            Continuous Integration and Continuous Deployment (CI/CD) Lab
+        </footer>
+
+    </div>
+
 </body>
 </html>
